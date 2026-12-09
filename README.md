@@ -3,7 +3,7 @@
 **Período:** 4º Semestre de Ciência da Computação (Jul/2026 – Dez/2026)
 
 ## Sobre o Projeto
-Projeto acadêmico focado no desenvolvimento de sistema com integração de banco de dados e linguagem C, incluindo a organização centralizada do código-fonte e produção de material audiovisual de apresentação.
+Projeto acadêmico focado no desenvolvimento de sistema.
 
 ## Minha Atuação
 * **Versionamento e Organização de Repositório:** Criação e estruturação do repositório principal no GitHub, organizando pastas, arquivos e entregáveis da equipe, além do controle de alterações via commits (Git).
