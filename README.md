@@ -1,6 +1,6 @@
 # Projeto Integrador – 4º Semestre
 
-**Período:** 4º Semestre de Ciência da Computação
+**Período:** 4º Semestre de Ciência da Computação (Jul/2026 – Dez/2026)
 
 ## Sobre o Projeto
 Projeto acadêmico focado no desenvolvimento de sistema com integração de banco de dados e linguagem C, incluindo a organização centralizada do código-fonte e produção de material audiovisual de apresentação.
