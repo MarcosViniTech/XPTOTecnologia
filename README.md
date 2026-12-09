@@ -1,50 +1,18 @@
-# XPTO Tecnologia
+# Projeto Integrador – 4º Semestre
 
-**Projeto Acadêmico | 4º Semestre de Ciência da Computação | UNINOVE**
+**Período:** 4º Semestre de Ciência da Computação
 
-Projeto acadêmico desenvolvido em equipe durante o 4º semestre de Ciência da Computação da UNINOVE.
+## Sobre o Projeto
+Projeto acadêmico focado no desenvolvimento de sistema com integração de banco de dados e linguagem C, incluindo a organização centralizada do código-fonte e produção de material audiovisual de apresentação.
 
-Este repositório tem como objetivo documentar minha participação no projeto, destacando as atividades de organização dos arquivos, estruturação do repositório no GitHub e produção audiovisual da apresentação final.
+## Minha Atuação
+* **Versionamento e Organização de Repositório:** Criação e estruturação do repositório principal no GitHub, organizando pastas, arquivos e entregáveis da equipe, além do controle de alterações via commits (Git).
+* **Produção Audiovisual e Documentação Visual:** Criação de recursos visuais, gravação das telas/funcionalidades e edição completa do vídeo de apresentação do projeto (sincronização de cortes, imagens e narração no CapCut).
 
-## 📂 Organização e estruturação do GitHub
+## Competências e Conhecimentos Aplicados
+* **Técnicos:** Linguagem C, Modelagem e Desenvolvimento de Banco de Dados, Git/GitHub e Edição de Vídeo (CapCut).
+* **Comportamentais:** Organização e atenção aos detalhes.
 
-Criei, estruturei e organizei o repositório principal do projeto no GitHub, reunindo os arquivos, pastas e materiais desenvolvidos pelos integrantes da equipe.
-
-Entre as atividades realizadas:
-
-- Criação e estruturação do repositório principal.
-- Organização das pastas, arquivos e entregáveis do projeto.
-- Centralização dos materiais desenvolvidos pela equipe.
-- Registro e acompanhamento das alterações por meio de commits.
-
-🔗 **Repositório completo:** [XPTO_Projeto_Uninove](https://github.com/MarcosViniTech/XPTO_Projeto_Uninove)
-
-O repositório reúne os materiais e entregas do projeto acadêmico, permitindo consultar e acompanhar o trabalho desenvolvido durante o semestre.
-
-## 🎬 Edição do vídeo de apresentação
-
-Editei e fiz a montagem do vídeo de apresentação final do projeto, utilizando como base a gravação de áudio realizada pelo integrante Marco.
-
-As atividades envolveram:
-
-- Criação de imagens para ilustrar e demonstrar o projeto.
-- Gravação de vídeos das telas e funcionalidades desenvolvidas.
-- Organização das imagens, gravações, cortes e demais elementos visuais.
-- Montagem e sincronização dos vídeos com a narração.
-- Edição e finalização do material utilizando CapCut.
-
-O objetivo foi reunir os diferentes elementos em uma apresentação visual organizada, demonstrando o projeto e documentando da melhor forma possível o trabalho realizado pela equipe.
-
-### Vídeo de apresentação
-
-**Link:** [Vídeo de apresentação](https://youtu.be/rHfejCNPnYc)
-
-## 🎓 Contexto acadêmico
-
-Projeto desenvolvido em equipe durante o **4º semestre do curso de Bacharelado em Ciência da Computação da UNINOVE**.
-
-Minha participação esteve concentrada na organização e estruturação dos materiais do projeto no GitHub e na produção audiovisual da apresentação final, contribuindo para a organização, documentação e divulgação das entregas realizadas pela equipe.
-
----
-
-**XPTO Tecnologia | Projeto Acadêmico — 2026**
+## Links
+* [Repositório no GitHub](https://github.com/MarcosViniTech/XPTOTecnologia)
+* [Vídeo de Apresentação](https://youtu.be/rHfejCNPnYc?is=ywSCegOx448RsZle)
